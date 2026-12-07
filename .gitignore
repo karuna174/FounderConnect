@@ -1,0 +1,29 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Django and databases
+.env
+*.env
+*.sqlite3
+db.sqlite3
+backend/config/media/
+**/media/
+backend/config/founderconnect_db
+
+# React
+node_modules/
+dist/
+
+# Personal documents
+*.pdf
+*.docx
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
